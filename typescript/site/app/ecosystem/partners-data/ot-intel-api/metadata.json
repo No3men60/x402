@@ -1,0 +1,7 @@
+{
+  "name": "OT/ICS Threat Intelligence API",
+  "description": "Hardware-aware threat intel for ICS/SCADA environments. Pay-per-call endpoints for CVE triage with OT context, internet-exposed device lookup, ICS threat actor profiles, IOC enrichment via AlienVault OTX, and live CISA ICS advisory feed. No API keys — pure USDC micropayments on Base.",
+  "websiteUrl": "https://ot-intel-api.onrender.com",
+  "category": "services-endpoints",
+  "logoUrl": "/images/ecosystem/logos/ot-intel-api.png"
+}
